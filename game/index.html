@@ -1,0 +1,173 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>LEVIATHAN LEDGER — 18 Species · 3 Boss Fish · One Day to Bank the Bay</title>
+<style>
+*{box-sizing:border-box;margin:0;font-family:Georgia,'Times New Roman',serif}
+body{background:#06222e;color:#fff8e7;overflow:hidden}
+#app{width:1280px;height:800px;margin:0 auto;padding:14px 18px;background:radial-gradient(900px 500px at 30% 0%,#17566b,#06222e 70%)}
+header{display:flex;align-items:center;gap:12px}
+.logo{width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe9a8,#e08a2e 60%,#7a3c10);border:3px solid #ffd98a}
+h1{font-size:34px;letter-spacing:2px;color:#ffd98a;text-shadow:0 2px 0 #5a2d08}
+.sub{font-size:14px;color:#bfe3ea;font-style:italic}
+.chips{margin-left:auto;display:flex;gap:10px}
+.chip{background:#0b3547;border:1px solid #2e7d96;border-radius:10px;padding:6px 14px;text-align:center;min-width:104px}
+.chip small{display:block;font-size:10px;letter-spacing:2px;color:#9fd3de}
+.chip b{font-size:21px;color:#fff}
+main{display:flex;gap:14px;margin-top:12px}
+#scene{flex:1;position:relative;border:3px solid #d9a441;border-radius:16px;overflow:hidden;height:560px;background:linear-gradient(#2b1a4d 0%,#8a3b5e 26%,#e8845a 40%,#f7c873 46%,#1a6f7d 47%,#0a4258 75%,#062c40 100%)}
+.sun{position:absolute;right:150px;top:120px;width:86px;height:86px;border-radius:50%;background:radial-gradient(circle,#fff3c4,#ffb35c 65%,transparent 72%)}
+.cloud{position:absolute;background:#fff2df;border-radius:40px;opacity:.92}
+.hill{position:absolute;border-radius:50%;background:#3a2456}
+.waterline{position:absolute;left:0;right:0;top:262px;height:4px;background:#ffe9b0;opacity:.8}
+.rays{position:absolute;left:0;right:0;top:266px;bottom:0;background:repeating-linear-gradient(100deg,transparent 0 70px,rgba(255,233,176,.13) 70px 96px)}
+.pier{position:absolute;left:0;top:238px;width:190px;height:16px;background:repeating-linear-gradient(90deg,#6b4226 0 26px,#57331d 26px 30px);border-top:4px solid #8a5a33}
+.post{position:absolute;top:254px;width:14px;height:120px;background:#4a2c17}
+.angler{position:absolute;left:70px;top:150px;width:120px;height:140px}
+.line{position:absolute;left:196px;top:96px;width:430px;height:3px;background:#fff8e7;transform:rotate(24deg);transform-origin:left;box-shadow:0 0 6px #fff}
+.boss{position:absolute;left:430px;top:250px;width:380px;filter:drop-shadow(0 14px 14px rgba(0,0,0,.45))}
+.school{position:absolute;opacity:.85}
+.tag{position:absolute;background:#06222ecc;border:1px solid #ffd98a;color:#ffe9a8;border-radius:20px;padding:4px 12px;font-size:13px;font-weight:bold}
+#banner{position:absolute;left:50%;transform:translateX(-50%);top:16px;background:#06222ee8;border:2px solid #ffd98a;border-radius:14px;padding:10px 26px;text-align:center;white-space:nowrap}
+#banner b{font-size:27px;color:#ffd98a;letter-spacing:1px}
+#banner span{display:block;font-size:15px;color:#dff4f8;margin-top:2px}
+#equation{position:absolute;left:50%;transform:translateX(-50%);top:104px;background:#fff8e7;color:#173a2e;border:3px solid #173a2e;border-radius:12px;padding:7px 20px;font-size:24px;font-weight:bold;box-shadow:0 6px 0 #173a2e;white-space:nowrap}
+#equation .red{color:#c0392b}
+#fight{position:absolute;left:22px;right:22px;bottom:16px;background:#041a24e8;border:2px solid #d9a441;border-radius:14px;padding:12px 18px}
+#fight .row{display:flex;justify-content:space-between;font-size:19px;font-weight:bold}
+#surge{color:#ff7a5c}
+.bar{height:22px;border-radius:12px;background:#123c4d;margin-top:8px;overflow:hidden;position:relative;border:1px solid #000}
+.fill{height:100%;background:linear-gradient(90deg,#37d67a,#ffd23f 62%,#e74c3c 86%);width:68%}
+.fill2{height:100%;background:linear-gradient(90deg,#2e9fd8,#7fe3ff);width:54%}
+.bar span{position:absolute;inset:0;text-align:center;font-size:13px;font-weight:bold;letter-spacing:2px;color:#06222e;text-shadow:0 1px #fff8}
+aside{width:330px;background:linear-gradient(#fff6df,#f3e2b8);color:#2c2416;border-radius:16px;border:3px solid #d9a441;padding:14px 16px;height:560px}
+.tabs{display:flex;gap:6px;margin-bottom:10px}
+.tabs div{flex:1;text-align:center;padding:7px 0;border-radius:8px;background:#e8d3a0;font-weight:bold;font-size:14px;cursor:pointer}
+.tabs .on{background:#8a4b16;color:#fff}
+aside h2{font-size:21px}
+aside .note{font-size:13px;color:#6b5a38;margin:3px 0 9px}
+.log{font-size:15px;line-height:1.35}
+.log div{display:flex;justify-content:space-between;border-bottom:1px dashed #c9ae72;padding:3.5px 0}
+.log b{color:#8a4b16}
+.total{margin-top:10px;background:#8a4b16;color:#fff;border-radius:10px;padding:10px 14px;display:flex;justify-content:space-between;font-size:18px;font-weight:bold}
+.order{margin-top:10px;border:2px dashed #b98a3e;border-radius:10px;padding:9px 12px;font-size:14px;background:#fffaf0}
+.shop{margin-top:10px;font-size:14px}
+.shop div{display:flex;justify-content:space-between;align-items:center;padding:4px 0}
+.shop button{background:#0e5a4a;color:#fff;border:0;border-radius:8px;padding:5px 12px;font-weight:bold;cursor:pointer}
+#controls{display:flex;gap:10px;margin-top:12px}
+#controls button{flex:1;padding:13px;border-radius:12px;border:2px solid #2e7d96;background:#0b3547;color:#dff4f8;font-size:17px;font-weight:bold;cursor:pointer;font-family:inherit}
+#controls button.on{background:#e8842e;border-color:#ffd98a;color:#fff}
+footer{margin-top:9px;text-align:center;font-size:14px;color:#bfe3ea}
+footer b{color:#ffd98a}
+#overlay{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:rgba(4,26,36,.55)}
+.card{background:#fff6df;color:#2c2416;border:4px solid #d9a441;border-radius:18px;padding:26px 34px;text-align:center;max-width:560px}
+.card h2{font-size:34px;color:#8a4b16}
+.card p{font-size:18px;margin:8px 0;line-height:1.45}
+.card button{background:#e8842e;color:#fff;border:0;border-radius:12px;padding:12px 30px;font-size:19px;font-weight:bold;cursor:pointer}
+</style></head><body><div id="app">
+<header><div class="logo"></div><div><h1>LEVIATHAN LEDGER</h1><div class="sub">18 species · 3 boss fish · one day, 06:00–19:00, to bank the bay</div></div>
+<div class="chips">
+<div class="chip"><small>CAUGHT</small><b id="cCaught">7 fish</b></div>
+<div class="chip"><small>DAY'S WORTH</small><b id="cWorth">214 coins</b></div>
+<div class="chip"><small>PURSE</small><b id="cPurse">86 coins</b></div>
+<div class="chip"><small>DAY 1</small><b id="cClock">17:23</b></div>
+</div></header>
+<main>
+<section id="scene">
+<div class="sun"></div>
+<div class="cloud" style="left:60px;top:36px;width:150px;height:38px"></div>
+<div class="cloud" style="left:300px;top:66px;width:110px;height:30px"></div>
+<div class="cloud" style="right:60px;top:44px;width:130px;height:34px"></div>
+<div class="hill" style="right:20px;top:215px;width:320px;height:110px"></div>
+<div class="hill" style="left:260px;top:228px;width:280px;height:90px;background:#4a2c66"></div>
+<div class="waterline"></div><div class="rays"></div>
+<div class="pier"></div><div class="post" style="left:26px"></div><div class="post" style="left:96px"></div><div class="post" style="left:162px"></div>
+<svg class="angler" viewBox="0 0 120 140"><circle cx="52" cy="26" r="15" fill="#f2b183"/><path d="M30 24 Q52 4 76 24 L82 30 L24 30Z" fill="#173a5e"/><path d="M40 42 Q52 36 64 44 L70 92 L58 92 L54 66 L46 92 L34 92Z" fill="#d95f2e"/><path d="M62 50 Q92 34 112 8" stroke="#8a5a33" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M36 92 L32 128 M66 92 L72 128" stroke="#173a5e" stroke-width="11" stroke-linecap="round"/></svg>
+<div class="line" id="line"></div>
+<svg class="boss" id="bossFish" viewBox="0 0 380 190">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb35c"/><stop offset=".45" stop-color="#e8842e"/><stop offset="1" stop-color="#9c4a12"/></linearGradient></defs>
+<path d="M20 95 Q90 18 210 22 Q320 26 352 78 L378 40 Q372 95 378 150 L350 112 Q316 166 205 170 Q88 172 20 95Z" fill="url(#bg)" stroke="#5a2d08" stroke-width="4"/>
+<path d="M120 30 Q150 95 122 162 M185 24 Q212 95 188 168 M252 32 Q276 95 254 160" stroke="#7a3c10" stroke-width="13" fill="none" opacity=".55"/>
+<circle cx="78" cy="78" r="13" fill="#fff"/><circle cx="80" cy="80" r="7" fill="#122"/><circle cx="83" cy="76" r="2.5" fill="#fff"/>
+<path d="M18 108 Q52 126 92 112" stroke="#5a2d08" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M150 22 Q185 -18 228 16 Q190 34 150 22Z" fill="#c96a1e" stroke="#5a2d08" stroke-width="3"/>
+<path d="M170 150 Q205 186 244 152 Q205 140 170 150Z" fill="#c96a1e" stroke="#5a2d08" stroke-width="3"/>
+<circle cx="140" cy="70" r="7" fill="#fff3c4"/><circle cx="215" cy="58" r="6" fill="#fff3c4"/><circle cx="282" cy="82" r="7" fill="#fff3c4"/><circle cx="180" cy="122" r="6" fill="#fff3c4"/>
+</svg>
+<svg class="school" style="left:250px;top:400px;width:150px" viewBox="0 0 150 60"><path d="M5 30 Q40 5 90 10 L125 2 Q118 30 125 58 L88 48 Q38 54 5 30Z" fill="#7fc8bc"/><circle cx="30" cy="26" r="4" fill="#06222e"/></svg>
+<svg class="school" style="right:70px;top:440px;width:170px" viewBox="0 0 170 66"><path d="M5 33 Q45 5 102 11 L142 2 Q134 33 142 64 L100 53 Q42 60 5 33Z" fill="#d9b45c"/><circle cx="34" cy="29" r="4" fill="#06222e"/></svg>
+<svg class="school" style="left:520px;top:470px;width:130px" viewBox="0 0 130 52"><path d="M5 26 Q36 4 78 9 L108 2 Q102 26 108 50 L76 42 Q34 47 5 26Z" fill="#5aa7a0"/><circle cx="27" cy="23" r="3.5" fill="#06222e"/></svg>
+<div class="tag" style="left:18px;top:14px" id="spotTag">Copper Shoal · Golden calm · Dusk 17:23</div>
+<div class="tag" style="right:18px;top:150px">BOSS 2 OF 3 · SURGE IN 4s</div>
+<div id="banner"><b id="bannerMain">FISH ON! BOSS 2 — THE COPPER LEVIATHAN</b><span id="bannerSub">Hold SPACE to reel — release on the red surge, or the line snaps</span></div>
+<div id="equation">COPPER LEVIATHAN <span class="red">14.6 kg</span> × 9c = <span class="red">131 coins</span> · tension 68%</div>
+<div id="fight"><div class="row"><span id="fightName">Hooked: Copper Leviathan (Boss) — 14.6 kg</span><span id="surge">SURGE! RELEASE — let it run!</span></div>
+<div class="bar"><div class="fill" id="tensionFill"></div><span id="tensionTxt">TENSION 68% — RELEASE ON THE RED SURGE</span></div>
+<div class="bar"><div class="fill2" id="reelFill"></div><span id="reelTxt">REELING IT IN — 54% TO THE PIER</span></div></div>
+<div id="overlay"><div class="card"><h2 id="ovTitle">LANDED!</h2><p id="ovBody"></p><button id="ovBtn">Keep fishing</button></div></div>
+</section>
+<aside>
+<div class="tabs"><div class="on">Day Log</div><div>Dock Shop</div><div>Field Guide</div></div>
+<h2>Day 1 Ledger — Copper Shoal</h2><div class="note" id="logNote">7 fish banked · 6 of 18 species stamped · 2 of 3 bosses still out there</div>
+<div class="log" id="log"></div>
+<div class="total"><span>What the day is worth</span><span id="worth2">214 coins</span></div>
+<div class="order"><b>Market order:</b> Innkeeper wants 2 Reed Perch — bonus <b>35 coins</b> · progress <b id="orderProg">1/2</b></div>
+<div class="shop">
+<div><span>Braided Line — holds +18% tension</span><button data-buy="line">40c</button></div>
+<div><span>Brass Reel — reel 25% faster</span><button data-buy="reel">55c</button></div>
+<div><span>Chum Bucket — bites twice as fast</span><button data-buy="chum">25c</button></div>
+</div>
+</aside>
+</main>
+<div id="controls">
+<button data-spot="Reed Channel">Reed Channel</button><button data-spot="Copper Shoal" class="on">Copper Shoal</button><button data-spot="Bell Buoy Deep">Bell Buoy Deep</button>
+<button data-bait="Bread Crumb">1 · Bread Crumb</button><button data-bait="Glass Shrimp" class="on">2 · Glass Shrimp</button><button data-bait="Night Squid">3 · Night Squid</button>
+</div>
+<footer><b>SPACE / hold mouse</b> cast &amp; reel · <b>release</b> on the surge · <b>Q/E</b> spot · <b>1–3</b> bait · <b>L</b> log · <b>S</b> shop — bank 300 coins before 19:00 or the bay keeps its ledger.</footer>
+</div>
+<script>
+const SPECIES=[["Reed Perch",.9,9],["Shoal Bream",1.2,15],["Amber Roach",1.1,14],["Copperfin",3.1,52],["Buoy Bass",2.2,30],["Verdigris Wrasse",2.1,40],["Lantern Pike",2.8,44],["Glass Eel",1.6,26],["Oyster Bream",1.4,18],["Drum Croaker",1.9,17],["Mangrove Snapper",1.4,18],["Tarpon Pup",2.4,36],["Moon Mackerel",2.0,32],["Kelp Grouper",3.4,58],["Saffron Sole",1.0,16],["Bell Ray",4.2,74],["Copper Leviathan",14.6,131],["Old Cartographer",18.2,190]];
+let caught=7,worth=214,purse=86,clock=17*60+23,spot="Copper Shoal",bait="Glass Shrimp";
+let state="fight",tension=68,reel=54,surge=true,fish=SPECIES[16],holding=false,perch=1,up={line:0,reel:0,chum:0};
+let logData=[["Copperfin · 3.1 kg · Rare","+52"],["Buoy Bass · 2.2 kg · Uncommon","+30"],["Verdigris Wrasse · 2.1 kg · Rare","+40"],["Amber Roach · 1.1 kg · Uncommon","+14"],["Shoal Bream · 1.2 kg · Common","+15"],["Copperfin · 2.4 kg · Rare","+41"],["Reed Perch · 0.9 kg · Common","+9"]];
+const $=id=>document.getElementById(id);const scene=new URLSearchParams(location.search).get("scene");
+function renderLog(){$("log").innerHTML=logData.slice(-7).map(x=>`<div><span>${x[0]}</span><b>${x[1]} coins</b></div>`).join("")}
+function render(){$("cCaught").textContent=caught+" fish";$("cWorth").textContent=worth+" coins";$("worth2").textContent=worth+" coins";$("cPurse").textContent=purse+" coins";
+$("cClock").textContent=String(Math.floor(clock/60)).padStart(2,"0")+":"+String(clock%60).padStart(2,"0");
+$("tensionFill").style.width=Math.min(100,tension)+"%";$("reelFill").style.width=Math.min(100,reel)+"%";
+$("tensionTxt").textContent="TENSION "+Math.round(tension)+"% — RELEASE ON THE RED SURGE";
+$("reelTxt").textContent="REELING IT IN — "+Math.round(reel)+"% TO THE PIER";
+$("equation").innerHTML=fish[0].toUpperCase()+" <span class='red'>"+fish[1].toFixed(1)+" kg</span> = <span class='red'>"+fish[2]+" coins</span> · tension "+Math.round(tension)+"%";
+$("fightName").textContent="Hooked: "+fish[0]+" — "+fish[1].toFixed(1)+" kg";
+$("surge").textContent=surge?"SURGE! RELEASE — let it run!":"Calm water — REEL!";
+$("orderProg").textContent=perch+"/2";renderLog()}
+function overlay(t,b){$("ovTitle").textContent=t;$("ovBody").innerHTML=b;$("overlay").style.display="flex"}
+$("ovBtn").onclick=()=>{$("overlay").style.display="none";cast()};
+function cast(){state="wait";tension=8;reel=0;surge=false;
+$("bannerMain").textContent="CAST OUT — "+spot.toUpperCase();$("bannerSub").textContent=bait+" sinking… watch for the bite, then hold SPACE";
+setTimeout(()=>{if(state!=="wait")return;fish=SPECIES[Math.floor(Math.random()*(Math.random()<.18?18:16))];state="fight";tension=42;reel=18;
+$("bannerMain").textContent="FISH ON! "+fish[0].toUpperCase();$("bannerSub").textContent="Hold SPACE to reel — release on the red surge";render()},up.chum?900:1800);render()}
+function landed(){state="done";caught++;worth+=fish[2];purse+=fish[2];if(fish[0]==="Reed Perch")perch=Math.min(2,perch+1);
+logData.push([fish[0]+" · "+fish[1].toFixed(1)+" kg","+"+fish[2]]);
+overlay("LANDED! "+fish[0].toUpperCase(),fish[1].toFixed(1)+" kg banked for <b>"+fish[2]+" coins</b>.<br>Day's worth now <b>"+worth+" / 300 coins</b> · "+caught+" fish in the ledger.");render()}
+function snapped(){state="done";overlay("LINE SNAPPED!","The "+fish[0]+" ran on the surge and took your "+bait+".<br>Release when the tension bar runs red — the ledger forgives, the bay does not.");render()}
+setInterval(()=>{if(scene||state!=="fight")return;clock+=0;surge=Math.random()<.38;
+if(holding){tension+=surge?7.5:2.2;reel+=surge?-1.5:(up.reel?4.4:3.5)}else{tension-=6;reel-=surge?2.5:.4}
+tension=Math.max(4,tension);reel=Math.max(0,reel);
+if(tension>=(up.line?118:100))snapped();else if(reel>=100)landed();render()},220);
+setInterval(()=>{if(clock<19*60){clock++;render()}},4000);
+addEventListener("keydown",e=>{if(e.code==="Space"){holding=true;e.preventDefault()}
+if(e.key>="1"&&e.key<="3")document.querySelectorAll("[data-bait]")[e.key-1].click();
+if(e.key==="q"||e.key==="e"){const b=[...document.querySelectorAll("[data-spot]")];let i=b.findIndex(x=>x.classList.contains("on"));b[(i+(e.key==="e"?1:2))%3].click()}});
+addEventListener("keyup",e=>{if(e.code==="Space")holding=false});
+$("scene").addEventListener("mousedown",()=>holding=true);addEventListener("mouseup",()=>holding=false);
+document.querySelectorAll("[data-spot]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-spot]").forEach(x=>x.classList.remove("on"));b.classList.add("on");spot=b.dataset.spot;$("spotTag").textContent=spot+" · Golden calm · Dusk "+$("cClock").textContent;cast()});
+document.querySelectorAll("[data-bait]").forEach(b=>b.onclick=()=>{document.querySelectorAll("[data-bait]").forEach(x=>x.classList.remove("on"));b.classList.add("on");bait=b.dataset.bait;cast()});
+document.querySelectorAll("[data-buy]").forEach(b=>b.onclick=()=>{const cost={line:40,reel:55,chum:25}[b.dataset.buy];if(purse>=cost&&!up[b.dataset.buy]){purse-=cost;up[b.dataset.buy]=1;b.textContent="OWNED";render()}});
+if(scene==="2"){caught=9;worth=312;purse=178;clock=18*60+41;tension=44;reel=82;surge=false;fish=SPECIES[17];
+$("bannerMain").textContent="FINAL BOSS — THE OLD CARTOGRAPHER";$("bannerSub").textContent="18.2 kg under the bell buoy — bank it and the day is yours";
+logData.push(["Copper Leviathan · 14.6 kg · Boss","+131"],["Lantern Pike · 2.8 kg · Rare","+44"])}
+if(scene==="3"){state="wait";tension=12;reel=0;surge=false;clock=9*60+14;caught=3;worth=68;purse=41;
+$("bannerMain").textContent="MORNING AT REED CHANNEL";$("bannerSub").textContent="Bread Crumb out — Reed Perch bite shallow before 10:00";
+$("spotTag").textContent="Reed Channel · Morning calm · 09:14";logData=logData.slice(0,3)}
+if(scene==="4"){state="done";caught=11;worth=421;purse=267;clock=19*60;tension=0;reel=100;
+setTimeout(()=>overlay("DAY BANKED — 421 COINS","11 fish · 9 of 18 species · both bosses landed.<br>Receipt: 421 coins − 120 gear = <b>301 net</b>. The bay signs your ledger."),50)}
+render();
+</script></body></html>
