@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/best-fishing-game-20261213-1200/mumun110795/leviathan-ledger-fishing/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 [![reward](https://make.fun/badge/best-fishing-game-20261213-1200/mumun110795/leviathan-ledger-fishing/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
-**LEVIATHAN LEDGER — 18 Species · 3 Boss Fish · One Day to Bank the Bay**
+**LEVIATHAN LEDGER — 24 Named Fish, 4 Bosses, and Every Fish Aims at a Lure**
 
 One day, 06:00–19:00, three spots, three baits, 18 species and 3 boss fish.
 Hold SPACE to reel, release on the red surge or the line snaps. Every catch
